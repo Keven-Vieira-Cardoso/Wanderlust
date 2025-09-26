@@ -1,0 +1,175 @@
+:root {
+    --primary-color: #0077b6;
+    --secondary-color: #00b4d8;
+    --text-color: #333;
+    --bg-color: #f4f4f9;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+}
+
+header {
+    background-color: rgba(240, 240, 240, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 1rem 5%;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 0.8);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: rgba(177, 177, 177, 0.8);
+}
+
+.principal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 100vh;
+    color: var(--white);
+    background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=2070&auto=format&fit=crop') center center/cover no-repeat;
+    position: relative;
+}
+
+.principal-titulo h1 {
+    font-size: 7rem;
+    margin-bottom: 0.5rem;
+}
+
+.principal-conteudo p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    font-weight: 300;
+}
+
+.pesquisa {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.pesquisa input {
+    padding: 1rem;
+    width: 400px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.pesquisa button {
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 5px;
+    background-color: rgba(95, 95, 95, 0.8);
+    color: var(--white);
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.pesquisa button:hover {
+    background-color: rgba(136, 136, 136, 0.8);
+}
+
+
+.funcionalidades {
+    padding: 4rem 5%;
+    text-align: center;
+}
+
+
+.funcionalidades h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+
+.cartões-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+
+.cartões {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.cartões:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+
+.cartões h3 {
+    color: rgba(136, 136, 136, 0.8);
+    margin-bottom: 1rem;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: #333;
+    color: var(--white);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+    .hero-content p {
+        font-size: 1.2rem;
+    }
+    .search-box {
+        flex-direction: column;
+        align-items: center;
+    }
+    .search-box input {
+        width: 80%;
+        margin-bottom: 10px;
+    }
+}
